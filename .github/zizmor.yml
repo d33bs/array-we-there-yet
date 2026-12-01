@@ -3,3 +3,8 @@ rules:
     config:
       policies:
         "*": ref-pin
+  dependabot-cooldown:
+    config:
+      # matches the intentional semver-patch-days: 3 cooldown already
+      # configured for the uv ecosystem in .github/dependabot.yml
+      days: 3
